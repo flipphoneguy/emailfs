@@ -24,8 +24,10 @@ A FUSE filesystem for IMAP email. Each account becomes a directory, folders are 
 ```bash
 git clone https://github.com/flipphoneguy/emailfs
 cd emailfs
-python -m emailfs ~/mail -c config.json
+pip install .
 ```
+
+This installs an `emailfs` command. Use `pip install -e .` instead to run straight from the checkout, so edits take effect without reinstalling. Without installing, `python -m emailfs` works from inside the repo directory.
 
 ## Configuration
 
@@ -55,7 +57,7 @@ Each account listed becomes a top-level directory. Per-account options: `imap_ss
 ## Usage
 
 ```bash
-python -m emailfs MOUNTPOINT -c config.json
+emailfs MOUNTPOINT -c config.json
 ```
 
 Runs in the background by default. Unmount with `fusermount -u MOUNTPOINT`.

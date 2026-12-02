@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "emailfs"
+version = "0.1.0"
+description = "Mount your email as a FUSE filesystem."
+readme = "README.md"
+license = "GPL-3.0-or-later"
+requires-python = ">=3.8"
+
+[project.urls]
+Homepage = "https://github.com/flipphoneguy/emailfs"
+
+[project.scripts]
+emailfs = "emailfs.__main__:main"
+
+[tool.setuptools]
+packages = ["emailfs"]
